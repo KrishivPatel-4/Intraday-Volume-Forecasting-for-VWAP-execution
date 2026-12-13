@@ -96,4 +96,4 @@ Chen, R., Feng, Y., Palomar, D. (2016). *Forecasting intraday trading volume: A 
 
 ## Author
 
-[Krishiv Patel]
+Krishiv Patel
